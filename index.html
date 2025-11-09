@@ -1,0 +1,39 @@
+<head>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <h2>🌟 Simple SaaS App</h2>
+  <p>Register or Login to continue</p>
+
+  <div class="container">
+
+<div class="form-box" id="registerBox">
+    <h3>Register</h3>
+    <input type="text" id="regName" placeholder="Enter your name">
+    <input type="number" id="regGrade" placeholder="Enter your grade">
+    <input type="password" id="regPassword" placeholder="Enter your password">
+    <button onclick="registerUser()">Register</button>
+    <p id="registerMessage" class="message"></p>
+    <p>Already have an account? <a href="#" onclick="showLogin()">Login here</a></p>
+</div>
+
+<div class="form-box" id="loginBox" style="display: none;">
+    <h3>Login</h3>
+    <input type="number" id="loginGrade" placeholder="Enter your grade">
+    <input type="password" id="loginPassword" placeholder="Enter your password">
+    <button onclick="loginUser()">Login</button>
+    <p id="loginMessage" class="message"></p>
+    <p>Don’t have an account? <a href="#" onclick="showRegister()">Register here</a></p>
+</div>
+
+<div class="form-box" id="welcomeBox" style="display: none;">
+    <h3>Welcome 🎉</h3>
+    <p id="welcomeMessage"></p>
+    <button onclick="logoutUser()">Logout</button>
+</div>
+
+  <script src="index.js"></script>
+</body>
+</html>
